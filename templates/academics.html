@@ -1,0 +1,79 @@
+{% extends 'base.html' %}
+{% block title %}Academics | Nyabirehe Primary School{% endblock %}
+{% block content %}
+<section class="py-5 text-center">
+    <div class="container">
+        <h6 class="text-primary fw-bold text-uppercase mb-3">Academic Programs</h6>
+        <h1 class="display-4 fw-bold mb-4">A Curriculum for <span style="color: var(--accent-blue);">Success</span></h1>
+        <p class="text-muted lead mx-auto" style="max-width: 800px;">We follow a globally-minded curriculum that encourages critical thinking, creativity, and a love for lifelong learning.</p>
+    </div>
+</section>
+
+<section class="py-5">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-8">
+                <div class="glass-card mb-4">
+                    <h3 class="fw-bold mb-4" style="color: var(--accent-blue);">Primary Education (P1 - P7)</h3>
+                    <p class="text-muted">Our primary program is designed to provide students with a strong academic foundation while fostering social and emotional growth. We focus on:</p>
+                    <div class="row g-4 mt-2">
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-check-circle text-primary me-3"></i>
+                                <span class="text-muted">Literacy & Numeracy</span>
+                            </div>
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-check-circle text-primary me-3"></i>
+                                <span class="text-muted">Integrated Science</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-check-circle text-primary me-3"></i>
+                                <span class="text-muted">Social Studies</span>
+                            </div>
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-check-circle text-primary me-3"></i>
+                                <span class="text-muted">Information Technology</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card">
+                    <h4 class="fw-bold mb-4">2026 Term Calendar</h4>
+                    <div class="table-responsive">
+                        <table class="table table-dark table-hover">
+                            <thead>
+                                <tr class="text-primary">
+                                    <th>Term</th>
+                                    <th>Start Date</th>
+                                    <th>End Date</th>
+                                </tr>
+                            </thead>
+                            <tbody class="text-muted">
+                                <tr><td>Term 1</td><td>Feb 5, 2026</td><td>May 3, 2026</td></tr>
+                                <tr><td>Term 2</td><td>May 27, 2026</td><td>Aug 23, 2026</td></tr>
+                                <tr><td>Term 3</td><td>Sept 16, 2026</td><td>Nov 29, 2026</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="glass-card h-100" style="border-color: var(--accent-yellow);">
+                    <h4 class="fw-bold mb-4" style="color: var(--accent-yellow);">Admissions</h4>
+                    <p class="text-muted small">We are currently accepting applications for the 2026 academic year. Join our community of learners today.</p>
+                    <ul class="list-unstyled text-muted small mt-4">
+                        <li class="mb-3"><i class="fas fa-file-pdf me-2 text-warning"></i> Admission Form.pdf</li>
+                        <li class="mb-3"><i class="fas fa-file-pdf me-2 text-warning"></i> Fee Structure 2026.pdf</li>
+                        <li class="mb-3"><i class="fas fa-file-pdf me-2 text-warning"></i> School Rules.pdf</li>
+                    </ul>
+                    <a href="{{ url_for('contact') }}" class="btn btn-warning w-100 mt-4">Inquire Online</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

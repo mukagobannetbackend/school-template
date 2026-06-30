@@ -1,0 +1,34 @@
+{% extends 'base.html' %}
+{% block title %}Our Staff | Nyabirehe Primary School{% endblock %}
+{% block content %}
+<section class="py-5 text-center">
+    <div class="container">
+        <h6 class="text-primary fw-bold text-uppercase mb-3">The Educators</h6>
+        <h1 class="display-4 fw-bold mb-4">Meet Our <span style="color: var(--accent-blue);">Expert Staff</span></h1>
+        <p class="text-muted lead mx-auto" style="max-width: 700px;">A dedicated team of professionals committed to nurturing the next generation of leaders.</p>
+    </div>
+</section>
+
+<section class="py-5">
+    <div class="container">
+        <div class="row g-4">
+            {% for member in staff %}
+            <div class="col-md-4">
+                <div class="glass-card text-center h-100">
+                    <div class="mb-4 d-inline-block p-2 rounded-circle" style="border: 2px solid var(--accent-blue);">
+                        <img src="https://ui-avatars.com/api/?name={{ member.name }}&background=0a0e14&color=38bdf8&size=120&bold=true" class="rounded-circle" alt="{{ member.name }}">
+                    </div>
+                    <h4 class="fw-bold mb-1">{{ member.name }}</h4>
+                    <p class="text-primary small fw-bold mb-3">{{ member.position }}</p>
+                    <p class="text-muted small">{{ member.bio }}</p>
+                    <div class="mt-4">
+                        <a href="#" class="text-muted me-3"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="text-muted"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+{% endblock %}

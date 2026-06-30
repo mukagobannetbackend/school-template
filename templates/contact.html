@@ -1,0 +1,86 @@
+{% extends 'base.html' %}
+{% block title %}Contact Us | Nyabirehe Primary School{% endblock %}
+{% block content %}
+<section class="py-5">
+    <div class="container">
+        <div class="row g-5">
+            <div class="col-lg-5">
+                <h6 class="text-primary fw-bold text-uppercase mb-3">Get in Touch</h6>
+                <h2 class="display-5 fw-bold mb-4">We'd Love to <span style="color: var(--accent-blue);">Hear From You</span></h2>
+                <p class="text-muted mb-5">Whether you're a prospective parent or a community member, our doors are always open for your inquiries.</p>
+                
+                <div class="glass-card mb-4">
+                    <div class="d-flex align-items-center">
+                        <div class="bg-primary-subtle p-3 rounded-3 me-4">
+                            <i class="fas fa-map-marker-alt text-primary"></i>
+                        </div>
+                        <div>
+                            <h6 class="fw-bold mb-0">Our Location</h6>
+                            <p class="text-muted small mb-0">Nyabirehe Village, Kisoro, Uganda</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card mb-4">
+                    <div class="d-flex align-items-center">
+                        <div class="bg-warning-subtle p-3 rounded-3 me-4">
+                            <i class="fas fa-phone text-warning"></i>
+                        </div>
+                        <div>
+                            <h6 class="fw-bold mb-0">Phone Number</h6>
+                            <p class="text-muted small mb-0">+256 700 000000</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card">
+                    <div class="d-flex align-items-center">
+                        <div class="bg-success-subtle p-3 rounded-3 me-4">
+                            <i class="fas fa-envelope text-success"></i>
+                        </div>
+                        <div>
+                            <h6 class="fw-bold mb-0">Email Address</h6>
+                            <p class="text-muted small mb-0">info@nyabirehe.edu</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="glass-card h-100">
+                    <h4 class="fw-bold mb-4">Send us a Message</h4>
+                    <form method="POST">
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <label class="form-label text-muted small">Full Name</label>
+                                <input type="text" name="name" class="form-control" placeholder="John Doe" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label text-muted small">Email Address</label>
+                                <input type="email" name="email" class="form-control" placeholder="john@example.com" required>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label text-muted small">Subject</label>
+                                <input type="text" name="subject" class="form-control" placeholder="Admission Inquiry" required>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label text-muted small">Your Message</label>
+                                <textarea name="message" class="form-control" rows="5" placeholder="How can we help you?" required></textarea>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary w-100 py-3">Send Message</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        
+        <div class="mt-5 pt-5">
+            <div class="image-container ratio ratio-21x9">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.758853685!2d32.5811!3d0.3136!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x177dbb945417960b%3A0x86f68c5675a8907b!2sKampala!5e0!3m2!1sen!2sug!4v1625123456789" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
